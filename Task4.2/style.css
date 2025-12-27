@@ -1,0 +1,96 @@
+*{
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f6f8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+.dark{
+  background:#0f172a;
+  color:white;
+}
+
+.container{
+  background:#fff;
+  width:100%;
+  max-width:420px;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.dark .container{
+  background:#1e293b;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.dark-btn{
+  border:none;
+  background:none;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.toggle-btns button{
+  width:48%;
+  margin:10px 1%;
+  padding:8px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:5px;
+}
+
+.section{
+  margin-top:15px;
+}
+
+.hidden{display:none;}
+
+input,textarea{
+  width:100%;
+  padding:8px;
+  margin:8px 0;
+}
+
+ul{
+  padding:0;
+}
+
+li{
+  list-style:none;
+  background:#e5e7eb;
+  padding:8px;
+  margin:6px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-radius:5px;
+}
+
+.completed{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.note{
+  background:#e0f2fe;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+}
+
+.note button{
+  margin-top:6px;
+}
